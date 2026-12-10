@@ -13,7 +13,7 @@ STREAMS = [
     ("PROC01", "PROC01-APR1-Architecting-Autonomous-Procurement-Strategy", "APR1", "Architecting Autonomous Procurement Strategy", "SAP Ariba Sourcing", _N),
     ("PROC02", "PROC02-ASR2-Architecting-Intelligent-Supplier-Sourcing", "ASR2", "Architecting Intelligent Supplier Sourcing", "SAP Ariba Supplier Lifecycle and Performance", _N),
     ("PROC03", "PROC03-ASN3-Architecting-Contract-Excellence", "ASN3", "Architecting Contract Excellence", "SAP Ariba Contracts", _N),
-    ("PROC04", "PROC04-ASU4-Architecting-Supplier-Relationship-Excellence", "ASU4", "Architecting Supplier Relationship Excellence", "SAP Business Network", _N),
+    ("PROC04", "PROC04-ASU4-Architecting-Supplier-Relationship-Excellence", "ASU4", "Architecting Supplier Relationship Excellence", "Icertis Contract Intelligence", _N),
     ("PROC05", "PROC05-APO5-Architecting-Autonomous-Procure-to-Pay", "APO5", "Architecting Autonomous Procure-to-Pay", "SAP Ariba Buying and Invoicing", _N),
     ("PROC06", "PROC06-ARI6-Architecting-Resilient-Supply-Operations", "ARI6", "Architecting Resilient Supply Operations", "SAP Ariba Category Management", _N),
     ("PROC07", "PROC07-AQC7-Architecting-Supplier-Quality-Performance-Excellence", "AQC7", "Architecting Supplier Quality and Performance Excellence", "SAP Ariba Supplier Risk", _N),

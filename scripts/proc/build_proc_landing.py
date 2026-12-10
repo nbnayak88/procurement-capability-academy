@@ -18,7 +18,7 @@ S = [
 ("PROC01","Sourcing Strategy","Run fair, fast tenders","Ariba Sourcing"),
 ("PROC02","Finding Suppliers","Onboard the right suppliers","Ariba Supplier Lifecycle & Performance"),
 ("PROC03","Contracts","Sign terms you can keep","Ariba Contracts"),
-("PROC04","Supplier Partnerships","Work as one network","SAP Business Network"),
+("PROC04","Supplier Partnerships","Keep every promise","Icertis Contract Intelligence"),
 ("PROC05","Buying & Paying","Buy right, pay on time","Ariba Buying & Invoicing"),
 ("PROC06","Resilient Supply","Keep supply flowing","Ariba Category Management"),
 ("PROC07","Supplier Quality","Spot risk before it hits","Ariba Supplier Risk"),
