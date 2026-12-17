@@ -2,6 +2,13 @@
 
 Every Thursday at **08:00 IST**, one note goes out from Dr. Niladri Bihari Nayak's own accounts. LinkedIn first, then the same note repurposed to the other channels. Notes are made and approved one episode at a time, never in bulk.
 
+## Accounts (confirmed 17 Dec 2026)
+
+- **LinkedIn:** personal profile (primary, posts as Dr. Niladri Bihari Nayak) and the business page (secondary, same note a few hours later or as a reshare).
+- **Facebook:** business Page (verified). Personal profile is not auto-posted.
+- **Instagram:** business account (verified), linked to the Facebook Page.
+- **Personal Facebook and Instagram accounts:** not part of the automated run.
+
 ## Channel matrix
 
 | Channel | Format | How it goes out | Automation status |
