@@ -62,11 +62,11 @@ Title banner, then eight numbered boxes in two columns, a small criteria table, 
 
 | Wk | Thursday | Note |
 |---|---|---|
-| 1 | 2026-12-31 | PROC01 Origin Story: The incident that started it: one story, one Decision Card |
-| 2 | 2027-01-07 | PROC02 Origin Story: The incident that started it: one story, one Decision Card |
-| 3 | 2027-01-14 | PROC03 Origin Story: The incident that started it: one story, one Decision Card |
-| 4 | 2027-01-21 | PROC04 Origin Story: The incident that started it: one story, one Decision Card |
-| 5 | 2027-01-28 | PROC05 Origin Story: The incident that started it: one story, one Decision Card |
+| 1 | 2026-12-31 | PROC01 Origin Story: The Cheapest Spare Part Carried the Biggest Risk |
+| 2 | 2027-01-07 | PROC02 Origin Story: The Winning Bid Had Not Passed the Technical Gate |
+| 3 | 2027-01-14 | PROC03 Origin Story: The Signed Contract Could Not Explain the PO |
+| 4 | 2027-01-21 | PROC04 Origin Story: Supplier Registered Once, Approved Everywhere |
+| 5 | 2027-01-28 | PROC05 Origin Story: Urgent Purchase, Missing Acceptance Record |
 | 6 | 2027-02-04 | PROC06 Origin Story: The incident that started it: one story, one Decision Card |
 | 7 | 2027-02-11 | PROC07 Origin Story: The incident that started it: one story, one Decision Card |
 | 8 | 2027-02-18 | PROC08 Origin Story: The incident that started it: one story, one Decision Card |
